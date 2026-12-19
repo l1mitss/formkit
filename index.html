@@ -12,33 +12,33 @@
   </head>
   <body>
     <header>
-      <strong class="brand">FormKit</strong
-      ><span class="tag">Web Components &nbsp; / &nbsp; 01</span>
+      <strong>◩ &nbsp; FormKit</strong
+      ><span>My workspace &nbsp; / &nbsp; Form builder</span
+      ><button id="download">Export HTML ↓</button>
     </header>
     <main>
-      <h1>Forms, piece by piece.</h1>
-      <p class="muted">
-        Try the controls, adjust the styling and copy a working example into
-        your project.
-      </p>
-      <div class="grid">
-        <aside class="stack">
-          <div class="tag">Components</div>
-          <div id="selection"></div>
-          <div class="tag">Appearance</div>
-          <div class="row">
-            <button id="dark" aria-pressed="false">Dark</button
-            ><button id="compact" aria-pressed="false">Compact</button>
+      <aside>
+        <h2>Insert fields</h2>
+        <div id="selection"></div>
+        <h2>Templates</h2>
+        <button id="settings">Workspace settings</button
+        ><button id="feedback">Feedback form</button
+        ><button id="blank">Blank form</button>
+      </aside>
+      <article>
+        <div class="between">
+          <span id="count"></span>
+          <div>
+            <button id="desktop" aria-pressed="true">Desktop</button
+            ><button id="mobile">Mobile</button>
           </div>
-          <label class="tag" for="radius"
-            >Corner radius &nbsp; <output id="radiusValue">8 px</output></label
-          ><input id="radius" type="range" min="0" max="22" value="8" />
-          <button id="reset">Reset styles</button>
-        </aside>
-        <div class="stack">
-          <section id="preview" aria-label="Preview">
-            <form id="example"></form>
-          </section>
+          <button id="undo">↶ Undo</button>
+        </div>
+        <section id="preview" aria-label="Preview">
+          <form id="example"></form>
+        </section>
+        <details open>
+          <summary>Developer export</summary>
           <section class="card stack">
             <div class="between">
               <h2>HTML + CSS</h2>
@@ -50,8 +50,30 @@
               to your HTML file and serve both over HTTP.</small
             >
           </section>
+        </details>
+      </article>
+      <aside>
+        <h2>Form outline</h2>
+        <div id="outline"></div>
+        <h2>Field settings</h2>
+        <label>Label<input id="label" maxlength="60" /></label
+        ><label id="optLabel"
+          >Options, comma separated<input id="options" maxlength="120"
+        /></label>
+        <div class="row">
+          <button id="up">↑ Up</button><button id="down">↓ Down</button
+          ><button id="remove">Remove</button>
         </div>
-      </div>
+        <h2>Appearance</h2>
+        <div class="row">
+          <button id="dark" aria-pressed="false">Dark</button
+          ><button id="compact" aria-pressed="false">Compact</button>
+        </div>
+        <label class="tag" for="radius"
+          >Corner radius &nbsp; <output id="radiusValue">8 px</output></label
+        ><input id="radius" type="range" min="0" max="22" value="8" />
+        <button id="reset">Reset styles</button>
+      </aside>
     </main>
     <footer>
       <span>Amar Sultan / FormKit</span

@@ -6,6 +6,10 @@ Six dependency-free form elements with native validation and form submission. Ad
 
 [![FormKit demo preview](preview.webp)](https://l1mitss.github.io/formkit/)
 
+## Try it
+
+Start with a template or a blank form. Insert controls, select a field in the outline to rename it or change its choices, then reorder or remove fields. Undo restores the last structural edit. Editing the structure resets preview values. Switch between desktop and mobile widths before exporting. Serve the exported HTML alongside [components.mjs](components.mjs).
+
 ## Use a component
 
 Copy [components.mjs](components.mjs) into a static project. No bundler or framework is needed.
