@@ -1,6 +1,6 @@
 const $ = (id) => document.getElementById(id);
 
-import "./components.mjs";
+import "./components.mjs?v=0901c9b2";
 const controls = [
   [
     "Text field",

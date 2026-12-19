@@ -2,9 +2,9 @@
 
 Six dependency-free form elements with native validation and form submission. Adjust the theme, spacing and corner radius, then copy the resulting markup.
 
-[Open the interactive demo](https://l1mitss.github.io/formkit/) · [Amar Sultan](https://github.com/l1mitss)
+[Open the interactive demo](https://l1mitss.github.io/formkit/?v=0901c9b2) · [Amar Sultan](https://github.com/l1mitss)
 
-[![FormKit demo preview](preview.webp)](https://l1mitss.github.io/formkit/)
+[![FormKit demo preview](preview.webp)](https://l1mitss.github.io/formkit/?v=0901c9b2)
 
 ## Try it
 
